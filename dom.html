@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNICUS</title>
+    </head>
+    <style>
+        .boxes {
+            width: 150px;
+            height: 150px;
+            background: cadetblue;
+        }
+    </style>
+<body id="body">
+    <div>
+        <h1>Javascript Class</h1>
+
+    <div id="box" class="boxes"></div>
+    <button onclick="changeColorToBrown()">change color to brown</button>
+    </div>
+    <script>
+        const body = document.getElementById("body");
+        console.log(body);
+        function changeColorToBrown() {
+            body.style.backgroundColor = "brown"
+        }
+    </script>
+    
+</body>
+</html>
